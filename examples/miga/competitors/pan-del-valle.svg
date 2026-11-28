@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100">
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#7c4a1e" stroke-width="5"/>
+  <g stroke="#7c4a1e" stroke-width="3" fill="#c08a3e" stroke-linecap="round">
+    <path d="M50 82 V30 M38 80 L44 36 M62 80 L56 36" fill="none"/>
+    <ellipse cx="50" cy="28" rx="4" ry="8"/><ellipse cx="43" cy="34" rx="4" ry="8" transform="rotate(-12 43 34)"/><ellipse cx="57" cy="34" rx="4" ry="8" transform="rotate(12 57 34)"/>
+  </g>
+  <text x="108" y="64" font-family="Georgia, serif" font-size="38" fill="#7c4a1e">Pan del Valle</text>
+</svg>
